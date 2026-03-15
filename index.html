@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calc Layout Example</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+}
+
+/* Header */
+
+.header{
+height:80px;
+background:black;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* Main Layout */
+
+.container{
+display:flex;
+height:calc(100vh - 80px);
+}
+
+/* Sidebar */
+
+.sidebar{
+width:200px;
+background:gray;
+color:white;
+padding:20px;
+}
+
+/* Content */
+
+.content{
+width:calc(100% - 200px);
+background:lightblue;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h2>My Website Header</h2>
+</div>
+
+<div class="container">
+
+<div class="sidebar">
+<h3>Sidebar</h3>
+<p>Home</p>
+<p>About</p>
+<p>Services</p>
+<p>Contact</p>
+</div>
+
+<div class="content">
+<h2>Main Content</h2>
+<p>
+This section takes the remaining width using CSS calc() function.
+</p>
+
+<p>
+Height is also calculated using calc(100vh - header height).
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
